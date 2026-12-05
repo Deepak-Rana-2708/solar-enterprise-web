@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body {
+    background-color: #17251D;
+    color: #FFFFFF;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+@keyframes pulseFlow {
+  0% {
+    stroke-dashoffset: 48;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.energy-line {
+  stroke-dasharray: 8 8;
+  animation: pulseFlow 1.4s linear infinite;
+}
