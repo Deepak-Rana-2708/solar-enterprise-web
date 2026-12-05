@@ -16,7 +16,8 @@ export const PRODUCTS = [
     efficiency: "23.2%",
     capacity: "620 Wp",
     warranty: "30-Yr Performance",
-    specs: "Dual-glass N-Type TOPCon, low thermal coefficient (-0.26%/°C), IP68 junction box.",
+    specs:
+      "Dual-glass N-Type TOPCon, low thermal coefficient (-0.26%/°C), IP68 junction box.",
     image:
       "https://sunsuppv.com/wp-content/uploads/2026/08/all-black-solar-panels-for-aesthetic-residential-installs.jpg",
   },
@@ -27,7 +28,8 @@ export const PRODUCTS = [
     efficiency: "98.8%",
     capacity: "15 kW",
     warranty: "12-Yr Standard",
-    specs: "Triple MPPT trackers, arc-fault protection, real-time telemetry bus.",
+    specs:
+      "Triple MPPT trackers, arc-fault protection, real-time telemetry bus.",
     image:
       "https://deye.com/wp-content/uploads/2023/06/Battery-Energy-Storage-System.jpg",
   },
@@ -49,7 +51,8 @@ export const PRODUCTS = [
     efficiency: "96.0%",
     capacity: "15 kWh",
     warranty: "15-Yr / 7,000 Cycles",
-    specs: "Cobalt-free LFP cells, active thermal management, modular up to 90 kWh.",
+    specs:
+      "Cobalt-free LFP cells, active thermal management, modular up to 90 kWh.",
     image:
       "https://enertechups.com/wp-content/uploads/2025/11/energy-storage-container.webp",
   },
@@ -60,7 +63,8 @@ export const PRODUCTS = [
     efficiency: "210 km/h Wind",
     capacity: "Up to 25 kW/array",
     warranty: "25-Yr Structural",
-    specs: "Anodized 6005-T6 alloy, pre-assembled EPDM seals, rapid single-bolt lock.",
+    specs:
+      "Anodized 6005-T6 alloy, pre-assembled EPDM seals, rapid single-bolt lock.",
     image:
       "https://www.venturehome.com/wp-content/uploads/2025/02/sunset-over-solar-roof-scaled.webp",
   },
@@ -71,7 +75,8 @@ export const PRODUCTS = [
     efficiency: "99.9%",
     capacity: "1500V DC Rated",
     warranty: "10-Yr Hardware",
-    specs: "Bi-directional CT sensors, surge arresters (SPD Type II), encrypted gateway.",
+    specs:
+      "Bi-directional CT sensors, surge arresters (SPD Type II), encrypted gateway.",
     image:
       "https://www.jsdsolar.com/wp-content/uploads/20261023/101/933cbfccb8c03a7f8e0f8104f697eef0.webp",
   },
@@ -82,7 +87,8 @@ export const SERVICES = [
     id: "residential",
     title: "Residential Solar",
     tag: "Homes & Smart Villas",
-    summary: "Architectural rooftop arrays paired with AI load shifting and battery backup.",
+    summary:
+      "Architectural rooftop arrays paired with AI load shifting and battery backup.",
     image:
       "https://solex.in/wp-content/uploads/2024/11/why-more-homeowners-are-switching-to-solar-rooftops.webp",
   },
@@ -90,7 +96,8 @@ export const SERVICES = [
     id: "commercial",
     title: "Commercial Solar",
     tag: "Offices, Retail & Cold Chain",
-    summary: "High-density commercial roofs engineered to cut daytime peak demand charges.",
+    summary:
+      "High-density commercial roofs engineered to cut daytime peak demand charges.",
     image:
       "https://coldwellenergy.com/wp-content/uploads/2022/12/commercia-solar-benefits-california-economy.jpg",
   },
@@ -98,7 +105,8 @@ export const SERVICES = [
     id: "industrial",
     title: "Industrial Solar",
     tag: "Factories & Warehouses",
-    summary: "Megawatt captive solar plants with substation integration and automated cleaning.",
+    summary:
+      "Megawatt captive solar plants with substation integration and automated cleaning.",
     image:
       "https://coldwellenergy.com/wp-content/uploads/2022/12/aerial-view-of-worker-standing-on-solar-panels.jpg",
   },
@@ -106,7 +114,8 @@ export const SERVICES = [
     id: "agricultural",
     title: "Agricultural Solar",
     tag: "Solar Pumps & Agri-PV",
-    summary: "Dual-use solar canopies and smart irrigation power for high-uptime farming.",
+    summary:
+      "Dual-use solar canopies and smart irrigation power for high-uptime farming.",
     image:
       "https://coldwellenergy.com/wp-content/uploads/2022/12/commercial-agriculture-solar-installation.jpg",
   },
@@ -114,23 +123,25 @@ export const SERVICES = [
     id: "on-grid",
     title: "On-Grid Systems",
     tag: "Net Metering",
-    summary: "Direct grid-tied architecture exporting surplus power for utility bill credits.",
+    summary:
+      "Direct grid-tied architecture exporting surplus power for utility bill credits.",
     image:
-      "https://www.allenergysolar.com/wp-content/uploads/commercial-photo-1.jpg",
+      "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80",
   },
   {
     id: "off-grid",
     title: "Off-Grid Systems",
     tag: "Autonomous Microgrid",
-    summary: "Self-sufficient solar + battery microgrids for remote and zero-grid sites.",
-    image:
-      "https://solarspot.in/assets/img/hero-octashield.jpg",
+    summary:
+      "Self-sufficient solar + battery microgrids for remote and zero-grid sites.",
+    image: "https://solarspot.in/assets/img/hero-octashield.jpg",
   },
   {
     id: "hybrid",
     title: "Hybrid Systems",
     tag: "Grid + Battery + AI",
-    summary: "Dynamic energy routing that balances grid export, battery reserve, and critical loads.",
+    summary:
+      "Dynamic energy routing that balances grid export, battery reserve, and critical loads.",
     image:
       "https://www.pvmars.com/wp-content/uploads/2024/01/how-does-solar-work.webp",
   },
@@ -142,7 +153,8 @@ export const PROJECTS = [
     location: "Mohali & Chandigarh Corridor",
     capacity: "1.8 MWp Commercial",
     yield: "2.65 GWh / yr",
-    summary: "High-albedo TPO roof array with predictive cloud-cover inverter dispatch.",
+    summary:
+      "High-albedo TPO roof array with predictive cloud-cover inverter dispatch.",
     image:
       "https://coldwellenergy.com/wp-content/uploads/2022/12/commercia-solar-benefits-california-economy.jpg",
   },
@@ -151,7 +163,8 @@ export const PROJECTS = [
     location: "Sahibzada Ajit Singh Nagar",
     capacity: "12.4 kW Hybrid + 15 kWh LFP",
     yield: "18,400 kWh / yr",
-    summary: "Flush matte-black modules with seamless inverter backup for 24/7 home automation.",
+    summary:
+      "Flush matte-black modules with seamless inverter backup for 24/7 home automation.",
     image:
       "https://solex.in/wp-content/uploads/2024/11/why-more-homeowners-are-switching-to-solar-rooftops.webp",
   },
@@ -160,7 +173,8 @@ export const PROJECTS = [
     location: "Malwa Belt",
     capacity: "650 kW Agri-PV",
     yield: "980 MWh / yr",
-    summary: "Elevated racking supporting crop cultivation underneath bifacial solar rows.",
+    summary:
+      "Elevated racking supporting crop cultivation underneath bifacial solar rows.",
     image:
       "https://coldwellenergy.com/wp-content/uploads/2022/12/commercial-agriculture-solar-installation.jpg",
   },
@@ -170,16 +184,19 @@ export const TESTIMONIALS = [
   {
     name: "Rohan Gill",
     role: "Plant Head, Gill Precision Forgings",
-    quote: "Peak tariff costs dropped by 41% in quarter one, and live telemetry gives our maintenance team instant visibility.",
+    quote:
+      "Peak tariff costs dropped by 41% in quarter one, and live telemetry gives our maintenance team instant visibility.",
   },
   {
     name: "Ananya Sharma",
     role: "Homeowner, 10 kW Hybrid System",
-    quote: "Zero power interruptions during summer outages and almost zero monthly electricity bills.",
+    quote:
+      "Zero power interruptions during summer outages and almost zero monthly electricity bills.",
   },
   {
     name: "Harpreet Sandhu",
     role: "Founder, Sandhu Cold Storage",
-    quote: "Clean engineering, fast commissioning, and reliable inverter uptime even under heavy compressor loads.",
+    quote:
+      "Clean engineering, fast commissioning, and reliable inverter uptime even under heavy compressor loads.",
   },
 ];
